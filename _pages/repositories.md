@@ -2,10 +2,12 @@
 layout: page
 permalink: /repositories/
 title: repositories
-description: code accompanying my papers. Everything is on <a href="https://github.com/kygeor">GitHub</a>.
+description:
 nav: true
 nav_order: 5
 ---
+
+<p class="post-description">code accompanying my papers. Everything is on <a href="https://github.com/kygeor">GitHub</a>.</p>
 
 {% if site.data.repositories.github_repos %}
 
